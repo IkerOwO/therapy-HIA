@@ -12,6 +12,7 @@ export async function loginUser(data: LoginUser) {
             '/backend/auth/login',
             data
         );
+        return user;
     } catch (e) {
         throw new Error(
             e instanceof Error ? e.message : "Error al loguear el usuario"
